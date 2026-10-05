@@ -1,15 +1,18 @@
-# 👋 Olá! Eu sou o Abdoul Rachid
+# Abdoul Rachid Lengane
 
-Desenvolvedor Front-end • React · TypeScript · Tailwind  
-Paixão por criar interfaces rápidas, acessíveis e testáveis.
+Game, mobile, and software developer.  
+Unity, Flutter, React, TypeScript, and C#.
 
-🔭 Estou construindo: dashboard e projetos full-stack com Next.js  
-🌱 Aprendendo: padrões avançados de React, testes e Web Vitals  
-📫 Contato: https://www.linkedin.com/in/abdoul-rachid-lengane-05a26136b/
+Portfolio: https://github.com/abdoulrl2028-cloud-Dev  
+LinkedIn: https://www.linkedin.com/in/abdoul-rac
 
-## Projetos em destaque
-- **Dashboard** — React + Next.js + Firebase — [Link no GitHub](https://github.com/seu-usuario/dashboard) · [Demo](https://seu-demo.vercel.app)
-- **Landing Page** — Next.js + Tailwind — [Link](https://github.com/seu-usuario/landing)
-- **Jogo 2D (mini)** — Phaser.js — [Link](https://github.com/seu-usuario/game)
+## Featured work
 
-> Buscando oportunidade júnior/estágio em Front-end. Aberto a freelas. 🚀
+- **Apartment Game** — 3D exploration in Unity
+- **FPS 3D** — action game in Unity
+- **AI Job Assistant** — Flutter app for jobs and resumes
+- **DevJobs** — tech job board in Next.js
+- **ObraManager** — Android app for construction jobs
+- **NEXA** — cross-platform social network
+
+Open to junior roles and freelance work.
